@@ -1,0 +1,90 @@
+<div class="mt-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="shoping__cart__table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th class="shoping__product">Sản phẩm</th>
+                                <th>Giá Tiền</th>
+                                <th>Số lượng</th>
+                                <th>Tổng</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {{#each orders.items}}
+                            <tr>
+                                <td class="shoping__cart__item">
+                                    <img src="{{this.product.image}}" alt="{{this.product.name}}">
+                                    <h5>{{this.product.name}}</h5>
+                                </td>
+                                <td class="shoping__cart__price">
+                                    {{formatPrice this.product.price}}₫
+                                </td>
+                                <td class="shoping__cart__quantity">
+                                    <div class="quantity">
+                                        <span>{{this.qty}}</span>
+                                    </div>
+                                </td>
+                                <td class="shoping__cart__total">
+                                    {{formatPrice this.total}}₫
+                                </td>
+                            </tr>
+                            {{/each}}
+
+                        </tbody>
+
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Checkout Section Begin -->
+<section class="checkout spad">
+    <div class="container">
+        <div class="checkout__form">
+            <h4>Thông tin khách hàng</h4>
+            <div class="row">
+                <div class="col-lg-8 col-md-6">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="checkout__input">
+                                <p>Họ và tên người nhận<span>*</span></p>
+                                <input type="text" name="customerName" value="{{orders.customerName}}">
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="checkout__input">
+                                <p>Số điện thoại<span>*</span></p>
+                                <input type="text" name="customerPhone" value="{{orders.customerPhone}}">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="checkout__input">
+                        <p>Địa chỉ nhận hàng<span>*</span></p>
+                        <input type="text" name="customerAddress" value="{{orders.customerAddress}}">
+                    </div>
+                    <div class="checkout__input">
+                        <p>Phương thức thanh toán</p>
+                        <input type="text" name="paymentMethod" value="{{orders.paymentMethod}}">
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="checkout__order">
+                        <h4>Tổng Tiền Các Hàng Trên</h4>
+                        <div class="checkout__order__total">
+                            Giá: <span>{{formatPrice orders.totalPrice}}₫</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Checkout Section End -->

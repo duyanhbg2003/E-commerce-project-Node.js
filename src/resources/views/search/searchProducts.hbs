@@ -1,0 +1,51 @@
+<div class="container mt-4">
+    <h2>Kết quả tìm kiếm cho: "{{q}}"</h2>
+
+    {{#if exact}}
+    <!-- Nếu tìm được sản phẩm chính xác -->
+    <div class="row featured__filter">
+        <div class="col-lg-3 col-md-4 col-sm-6 mix">
+            <a href="/products/{{exact.slug}}">
+                <div class="featured__item">
+                    <div class="featured__item__pic set-bg" data-setbg="{{exact.image}}"></div>
+                </div>
+            </a>
+            <ul class="featured__item__pic__hover">
+                <li><a href="#"><i class="fa fa-heart"></i></a></li>
+                <li><a href="#"><i class="fa fa-retweet"></i></a></li>
+                <li><a href="#"><i class="fa fa-shopping-cart"></i></a></li>
+            </ul>
+            <div class="featured__item__text">
+                <h6><a href="/products/{{exact.slug}}">{{exact.name}}</a></h6>
+                <h5>{{exact.price}} đ</h5>
+            </div>
+        </div>
+    </div>
+    {{else}}
+    <!-- Nếu không có exact thì hiển thị list -->
+    {{#if list.length}}
+    <div class="row featured__filter">
+        {{#each list}}
+        <div class="col-lg-3 col-md-4 col-sm-6 mix">
+            <a href="/products/{{this.slug}}">
+                <div class="featured__item">
+                    <div class="featured__item__pic set-bg" data-setbg="{{this.image}}"></div>
+                </div>
+            </a>
+            <ul class="featured__item__pic__hover">
+                <li><a href="#"><i class="fa fa-heart"></i></a></li>
+                <li><a href="#"><i class="fa fa-retweet"></i></a></li>
+                <li><a href="#"><i class="fa fa-shopping-cart"></i></a></li>
+            </ul>
+            <div class="featured__item__text">
+                <h6><a href="/products/{{this.slug}}">{{this.name}}</a></h6>
+                <h5>{{this.price}} đ</h5>
+            </div>
+        </div>
+        {{/each}}
+    </div>
+    {{else}}
+    <p>Không tìm thấy sản phẩm nào.</p>
+    {{/if}}
+    {{/if}}
+</div>

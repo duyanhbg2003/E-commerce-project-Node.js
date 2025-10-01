@@ -1,0 +1,27 @@
+<div class="container mt-5">
+    <h2 class="mb-4 text-center">Sửa Sản Phẩm</h2>
+    {{!-- action này có nghĩa là router action từ đâu thì p ở đó, ví dụ: /products/:id?_method=PUT --}}
+    <form method="POST" action="/products/{{product._id}}?_method=PUT">
+
+        <!-- Trường ảnh -->
+        <div class="mb-3">
+            <label for="image" class="form-label">Ảnh sản phẩm (link)</label>
+            <input type="text" class="form-control" id="image" name="image" value="{{product.image}}" required>
+        </div>
+
+        <!-- Trường tên -->
+        <div class="mb-3">
+            <label for="name" class="form-label">Tên sản phẩm</label>
+            <input type="text" class="form-control" id="name" name="name" value="{{product.name}}" required>
+        </div>
+
+        <!-- Trường giá -->
+        <div class="mb-3">
+            <label for="price" class="form-label">Giá sản phẩm (VNĐ)</label>
+            <input type="number" class="form-control" id="price" name="price" value="{{product.price}}" required>
+        </div>
+
+        <button type="submit" class="btn btn-success">Cập nhật</button>
+        <a href="/products/list" class="btn btn-secondary">Hủy</a>
+    </form>
+</div>

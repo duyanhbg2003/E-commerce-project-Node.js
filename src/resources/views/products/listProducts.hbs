@@ -1,0 +1,39 @@
+<div class="container mt-5 d-flex justify-content-center">
+    <div class="col-md-10">
+        <h2 class="text-center mb-4">Bảng Sản Phẩm Đã Thêm</h2>
+        <table class="table table-bordered text-center align-middle">
+            <thead class="table-dark">
+                <tr>
+                    <th>Ảnh</th>
+                    <th>Tên sản phẩm</th>
+                    <th>Giá (VNĐ)</th>
+                    <th>Sửa</th>
+                    <th>Xoá</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{#each product}}
+                <tr>
+                    <td>
+                        <img src="{{this.image}}" alt="{{this.name}}"
+                            style="width: 80px; height: 80px; object-fit: cover;">
+                    </td>
+                    <td>{{this.name}}</td>
+                    <td>{{this.price}}</td>
+                    <td>
+                        <a href="/products/{{this._id}}/edit" class="btn btn-sm btn-primary">Sửa</a>
+                    </td>
+                    <td>
+                        <form method="POST" action="/products/{{this._id}}?_method=DELETE" style="display:inline;">
+                            <button type="submit" class="btn btn-sm btn-danger"
+                                onclick="return confirm('Bạn có chắc muốn xoá sản phẩm này không?');">
+                                Xoá
+                            </button>
+                        </form>
+                    </td>
+                </tr>
+                {{/each}}
+            </tbody>
+        </table>
+    </div>
+</div>

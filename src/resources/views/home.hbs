@@ -1,0 +1,373 @@
+<section class="hero">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-3">
+                <div class="hero__categories">
+                    <div class="hero__categories__all">
+                        <i class="fa fa-bars"></i>
+                        <span>DANH MỤC</span>
+                    </div>
+                    <ul class="mune">
+                        <!-- ĐIỆN THOẠI -->
+                        <li>
+                            <a href="#"><i class="fa fa-mobile-alt"></i> Điện thoại</a>
+                            <div class="submune">
+                                <h5 class="submune-header">Hãng điện thoại</h5>
+                                {{#each data}}
+                                <div class="submune-collum">
+                                    <h5>{{brand}}</h5>
+                                    <ul>
+                                        {{#each products}}
+                                        <li><a href="/products/{{slug}}">{{name}}</a></li>
+                                        {{/each}}
+                                    </ul>
+                                </div>
+                                {{/each}}
+
+                                <div class="submune-collum">
+                                    <h5>Mức giá</h5>
+                                    <ul>
+                                        <li><a href="/?price=duoi2">Dưới 2 triệu</a></li>
+                                        <li><a href="/?price=2-4">2 - 4 triệu</a></li>
+                                        <li><a href="/?price=4-7">4 - 7 triệu</a></li>
+                                        <li><a href="/?price=7-13">7 - 13 triệu</a></li>
+                                        <li><a href="/?price=13-20">13 - 20 triệu</a></li>
+                                        <li><a href="/?price=tren20">Trên 20 triệu</a></li>
+                                    </ul>
+                                </div>
+
+
+                            </div>
+                        </li>
+
+                        <!-- MÁY TÍNH ĐỂ BÀN -->
+                        <li>
+                            <a href="#"><i class="fa fa-desktop"></i> Máy tính để bàn</a>
+                            <div class="submune">
+                                <h5 class="submune-header">Hãng máy tính</h5>
+
+                                <div class="submune-collum">
+                                    <h5>Dell</h5>
+                                    <ul>
+                                        <li><a href="#">Dell OptiPlex</a></li>
+                                        <li><a href="#">Dell Precision</a></li>
+                                        <li><a href="#">Dell Inspiron</a></li>
+                                        <li><a href="#">Dell XPS</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="submune-collum">
+                                    <h5>HP</h5>
+                                    <ul>
+                                        <li><a href="#">HP EliteDesk</a></li>
+                                        <li><a href="#">HP ProDesk</a></li>
+                                        <li><a href="#">HP Pavilion</a></li>
+                                        <li><a href="#">HP OMEN</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="submune-collum">
+                                    <h5>Lenovo</h5>
+                                    <ul>
+                                        <li><a href="#">ThinkCentre</a></li>
+                                        <li><a href="#">IdeaCentre</a></li>
+                                        <li><a href="#">Legion Tower</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="submune-collum">
+                                    <h5>Asus</h5>
+                                    <ul>
+                                        <li><a href="#">ROG Gaming</a></li>
+                                        <li><a href="#">TUF Gaming</a></li>
+                                        <li><a href="#">VivoPC</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="submune-collum">
+                                    <h5>Apple</h5>
+                                    <ul>
+                                        <li><a href="#">iMac 24"</a></li>
+                                        <li><a href="#">Mac Mini</a></li>
+                                        <li><a href="#">Mac Studio</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="submune-collum">
+                                    <h5>Mức giá</h5>
+                                    <ul>
+                                        <li><a href="#">Dưới 10 triệu</a></li>
+                                        <li><a href="#">10 - 20 triệu</a></li>
+                                        <li><a href="#">20 - 30 triệu</a></li>
+                                        <li><a href="#">Trên 30 triệu</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- TIVI -->
+                        <li>
+                            <a href="#"><i class="fa fa-tv"></i> Tivi</a>
+                            <div class="submune">
+                                <h5 class="submune-header">Hãng tivi</h5>
+
+                                <div class="submune-collum">
+                                    <h5>Samsung TV</h5>
+                                    <ul>
+                                        <li><a href="#">QLED 4K</a></li>
+                                        <li><a href="#">Neo QLED 8K</a></li>
+                                        <li><a href="#">Crystal UHD</a></li>
+                                        <li><a href="#">The Frame</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="submune-collum">
+                                    <h5>LG</h5>
+                                    <ul>
+                                        <li><a href="#">OLED TV</a></li>
+                                        <li><a href="#">NanoCell</a></li>
+                                        <li><a href="#">UHD TV</a></li>
+                                        <li><a href="#">Smart TV</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="submune-collum">
+                                    <h5>Sony</h5>
+                                    <ul>
+                                        <li><a href="#">Bravia XR</a></li>
+                                        <li><a href="#">Google TV</a></li>
+                                        <li><a href="#">4K HDR</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="submune-collum">
+                                    <h5>TCL</h5>
+                                    <ul>
+                                        <li><a href="#">Mini LED</a></li>
+                                        <li><a href="#">QLED</a></li>
+                                        <li><a href="#">Android TV</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="submune-collum">
+                                    <h5>Xiaomi TV</h5>
+                                    <ul>
+                                        <li><a href="#">Mi TV P1</a></li>
+                                        <li><a href="#">Redmi Smart TV</a></li>
+                                        <li><a href="#">TV A2</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="submune-collum">
+                                    <h5>Mức giá</h5>
+                                    <ul>
+                                        <li><a href="#">Dưới 10 triệu</a></li>
+                                        <li><a href="#">10 - 20 triệu</a></li>
+                                        <li><a href="#">20 - 40 triệu</a></li>
+                                        <li><a href="#">Trên 40 triệu</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- LAPTOP -->
+                        <li>
+                            <a href="#"><i class="fa fa-laptop"></i> Laptop</a>
+                            <div class="submune">
+                                <h5 class="submune-header">Hãng laptop</h5>
+
+                                <div class="submune-collum">
+                                    <h5>Apple MacBook</h5>
+                                    <ul>
+                                        <li><a href="#">MacBook Pro M3</a></li>
+                                        <li><a href="#">MacBook Air M2</a></li>
+                                        <li><a href="#">MacBook Air M1</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="submune-collum">
+                                    <h5>Dell</h5>
+                                    <ul>
+                                        <li><a href="#">XPS Series</a></li>
+                                        <li><a href="#">Inspiron</a></li>
+                                        <li><a href="#">Latitude</a></li>
+                                        <li><a href="#">Alienware</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="submune-collum">
+                                    <h5>HP</h5>
+                                    <ul>
+                                        <li><a href="#">Pavilion</a></li>
+                                        <li><a href="#">Envy</a></li>
+                                        <li><a href="#">EliteBook</a></li>
+                                        <li><a href="#">Omen Gaming</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="submune-collum">
+                                    <h5>Lenovo</h5>
+                                    <ul>
+                                        <li><a href="#">ThinkPad</a></li>
+                                        <li><a href="#">IdeaPad</a></li>
+                                        <li><a href="#">Yoga</a></li>
+                                        <li><a href="#">Legion Gaming</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="submune-collum">
+                                    <h5>Asus</h5>
+                                    <ul>
+                                        <li><a href="#">ZenBook</a></li>
+                                        <li><a href="#">ROG Gaming</a></li>
+                                        <li><a href="#">VivoBook</a></li>
+                                        <li><a href="#">TUF Gaming</a></li>
+                                    </ul>
+                                </div>
+
+                                <div class="submune-collum">
+                                    <h5>Mức giá</h5>
+                                    <ul>
+                                        <li><a href="#">Dưới 15 triệu</a></li>
+                                        <li><a href="#">15 - 25 triệu</a></li>
+                                        <li><a href="#">25 - 40 triệu</a></li>
+                                        <li><a href="#">Trên 40 triệu</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-lg-9">
+                <div class="hero__search">
+                    <div class="hero__search__form">
+                        <form action="/search" method="GET">
+                            <input type="text" name="q" placeholder="Bạn muốn mua gì?">
+                            <button type="submit" class="site-btn">TÌM KIẾM</button>
+                        </form>
+                    </div>
+                    <div class="hero__search__phone">
+                        <div class="hero__search__phone__icon">
+                            <i class="fa fa-phone"></i>
+                        </div>
+                        <div class="hero__search__phone__text">
+                            <h5>0339989576</h5>
+                            <span>support 24/7 time</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero__item set-bg" data-setbg="img/hero/banner.jpg">
+                    <div class="hero__text">
+                        <span>FRUIT FRESH</span>
+                        <h2>Vegetable <br />100% Organic</h2>
+                        <p>Free Pickup and Delivery Available</p>
+                        <a href="#" class="primary-btn">SHOP NOW</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Hero Section End -->
+
+<!-- Categories Section Begin -->
+<section class="categories">
+    <div class="container">
+        <div class="section-title">
+            <h2>HOT SALE CUỐI TUẦN</h2>
+        </div>
+        <div class="row">
+            <div class="categories__slider owl-carousel">
+                <div class="col-lg-3">
+                    <div class="categories__item set-bg" data-setbg="img/categories/cat-1.jpg">
+                        <h5><a href="#">Fresh Fruit</a></h5>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="categories__item set-bg" data-setbg="img/categories/cat-2.jpg">
+                        <h5><a href="#">Dried Fruit</a></h5>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="categories__item set-bg" data-setbg="img/categories/cat-3.jpg">
+                        <h5><a href="#">Vegetables</a></h5>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="categories__item set-bg" data-setbg="img/categories/cat-4.jpg">
+                        <h5><a href="#">drink fruits</a></h5>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <div class="categories__item set-bg" data-setbg="img/categories/cat-5.jpg">
+                        <h5><a href="#">drink fruits</a></h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Categories Section End -->
+
+<!-- Featured Section Begin -->
+{{#each categories}}
+<section class="featured spad">
+    <div class="container">
+        <div class="section-title">
+            <h2>
+                <a href="/categories/{{this.slug}}">{{this.name}}</a>
+            </h2>
+
+        </div>
+        <div class="row featured__filter">
+            {{#if this.products.length}}
+            {{#each this.products}}
+            <div class="col-lg-3 col-md-4 col-sm-6 mix">
+                <a href="/products/{{this.slug}}">
+                    <div class="featured__item">
+                        <div class="featured__item__pic set-bg" data-setbg="{{this.image}}">
+                </a>
+                <ul class="featured__item__pic__hover">
+                    <li><a href="#"><i class="fa fa-heart"></i></a></li>
+                    <li><a href="#"><i class="fa fa-retweet"></i></a></li>
+                    <li><a href="#"><i class="fa fa-shopping-cart"></i></a></li>
+                </ul>
+            </div>
+            <div class="featured__item__text">
+                <h6><a href="/products/{{this.slug}}">{{this.name}}</a></h6>
+                <h5>{{formatPrice this.price}}</h5>
+            </div>
+        </div>
+    </div>
+    {{/each}}
+    {{else}}
+    <p>Chưa có sản phẩm nào trong danh mục này.</p>
+    {{/if}}
+    </div>
+    </div>
+</section>
+{{/each}}
+
+
+
+<!-- Featured Section End -->
+
+<!-- Banner Begin -->
+<div class="banner">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6 col-md-6 col-sm-6">
+                <div class="banner__pic">
+                    <img src="img/banner/banner-1.jpg" alt="">
+                </div>
+            </div>
+            <div class="col-lg-6 col-md-6 col-sm-6">
+                <div class="banner__pic">
+                    <img src="img/banner/banner-2.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Banner End -->

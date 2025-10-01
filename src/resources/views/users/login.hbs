@@ -1,0 +1,30 @@
+<div class="d-flex justify-content-center align-items-center vh-100">
+    <div class="card p-4 shadow" style="min-width: 400px;">
+        <h2 class="text-center mb-4">Đăng Nhập</h2>
+        <form method="post" action="/users/login">
+            <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" name="email" placeholder="Nhập Email" required>
+            </div>
+            <div class="mb-3">
+                <label for="password" class="form-label">Mật khẩu</label>
+                <input type="password" class="form-control" id="password" name="password" placeholder="Nhập Mật Khẩu"
+                    required>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">Đăng Nhập</button>
+            <div class="mt-5">
+                <!-- Nút login Google -->
+                <div class="text-center">
+                    <a href="/users/google" class="btn btn-danger w-100">
+                        <i class="fab fa-google me-2"></i> Đăng nhập với Google
+                    </a>
+                </div>
+            </div>
+        </form>
+        <div class="text-center mt-3">
+            <span>Chưa có tài khoản?</span>
+            <a href="/users/register">Đăng ký ngay</a>
+        </div>
+    </div>
+</div>

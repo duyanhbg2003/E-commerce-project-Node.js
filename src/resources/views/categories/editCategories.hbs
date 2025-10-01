@@ -1,0 +1,12 @@
+<div class="container mt-5">
+    <h2 class="mb-4 text-center">Sửa Danh Mục</h2>
+    {{!-- action này có nghĩa là router action từ đâu thì p ở đó ví dụ : /categories/:id?_method=put --}}
+    <form method="POST" action="/categories/{{categories._id}}?_method=PUT">
+        <div class="mb-3">
+            <label for="name" class="form-label">Tên danh mục</label>
+            <input type="text" class="form-control" id="name" name="name" value="{{categories.name}}" required>
+        </div>
+        <button type="submit" class="btn btn-success">Cập nhật</button>
+        <a href="/categories/list" class="btn btn-secondary">Hủy</a>
+    </form>
+</div>
